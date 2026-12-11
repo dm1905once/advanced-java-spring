@@ -8,6 +8,7 @@ import org.springframework.stereotype.Component;
 public class Laptop {
     private Processor processor;
     private OS os;
+    private Memory memory;
 
     @Autowired
     public void setProcessor(Processor processor) {
@@ -19,7 +20,10 @@ public class Laptop {
         this.os = os;
     }
 
+    @Autowired
+    public void setMemory(Memory memory) { this.memory = memory; }
+
     public String printLaptopConfiguration() {
-        return "processor: " + processor.getCore() + " core " + processor.getName() + "\nOS: " + os.getName();
+        return "processor: " + processor.getCore() + " core " + processor.getName() + "\nOS: " + os.getName() + "\nMemory(GB): " + memory.getCapacityGB();
     }
 }
