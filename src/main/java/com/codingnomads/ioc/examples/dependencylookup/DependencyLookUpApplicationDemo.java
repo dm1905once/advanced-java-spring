@@ -14,5 +14,8 @@ public class DependencyLookUpApplicationDemo {
         ApplicationContext ctx = new AnnotationConfigApplicationContext(IOCDemoConfiguration.class);
         GreetingRenderer greetingRenderer = ctx.getBean("renderer", GreetingRenderer.class);
         greetingRenderer.render();
+        GreetingProvider greetingProvider = ctx.getBean("danielProvider", GreetingProvider.class);
+        greetingRenderer.setGreetingProvider(greetingProvider);
+        greetingRenderer.render();
     }
 }
