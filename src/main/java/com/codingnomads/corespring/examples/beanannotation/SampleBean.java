@@ -7,7 +7,7 @@ public class SampleBean {
         System.out.println("bean is getting ready!");
     }
 
-    public void init() {
+    public void initialize() {
         System.out.println("bean init() is gathering resources..");
     }
 

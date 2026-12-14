@@ -7,8 +7,11 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class BeanAnnotationConfig {
 
-    @Bean(initMethod = "init", destroyMethod = "cleanup", name = "friendly_bean_name")
+    @Bean(initMethod = "initialize", destroyMethod = "cleanup", name = "friendly_bean_name")
     public SampleBean sampleBean() {
         return new SampleBean();
     }
+
+    @Bean(initMethod = "initialize", destroyMethod = "cleanup", name = "a_different_bean_name")
+    public SampleBean sampleBean2() {return new SampleBean(); }
 }
