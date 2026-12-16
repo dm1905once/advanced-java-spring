@@ -6,6 +6,7 @@ build/
 !**/src/test/**
 **/.DS_Store
 .DS_Store
+.env
 
 ### STS ###
 .apt_generated
